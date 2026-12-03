@@ -1,0 +1,11 @@
+project: savantenvs/bubblewrap
+target: bwrap-args
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bwrap-args/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/bwrap-args @@
+    afl: true
+    timeout: 5

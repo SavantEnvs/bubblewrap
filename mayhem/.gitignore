@@ -1,0 +1,4 @@
+# build outputs of mayhem/build.sh (removed by git clean -ffdX)
+/out/
+/build-fuzz/
+/build-test/
